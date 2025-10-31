@@ -1,0 +1,340 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #fff;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* 头部样式 */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo h1 {
+    font-size: 2rem;
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav li {
+    margin: 0 15px;
+}
+
+.nav a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: #fff;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.search-bar input {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px 0 0 20px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    outline: none;
+}
+
+.search-bar button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 0 20px 20px 0;
+    background: #ff7e5f;
+    color: white;
+    cursor: pointer;
+}
+
+/* 主要内容区域 */
+.main-content {
+    display: flex;
+    margin: 30px 0;
+    gap: 30px;
+}
+
+/* 推荐歌曲区域 */
+.recommended-songs {
+    flex: 3;
+}
+
+.recommended-songs h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #ffb347;
+}
+
+.song-list {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.song-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: background 0.3s;
+    cursor: pointer;
+}
+
+.song-item:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.song-item img {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    margin-right: 15px;
+}
+
+.song-info {
+    flex: 1;
+}
+
+.song-info h3 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.song-info p {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.song-duration {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* 热门榜单区域 */
+.hot-charts {
+    flex: 1;
+}
+
+.hot-charts h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #ffb347;
+}
+
+.chart-list {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.chart-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: background 0.3s;
+    cursor: pointer;
+}
+
+.chart-item:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.rank {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-right: 15px;
+    color: #ff7e5f;
+}
+
+.chart-song-info h4 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.chart-song-info p {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* 播放器控制栏 */
+.player {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(30, 30, 30, 0.95);
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.current-song {
+    display: flex;
+    align-items: center;
+    width: 25%;
+}
+
+.current-song img {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    margin-right: 15px;
+}
+
+.song-details h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.song-details p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+}
+
+.player-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+}
+
+.control-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin: 0 10px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    transition: background 0.3s;
+}
+
+.control-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.play-btn {
+    background: #ff7e5f !important;
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+}
+
+.progress-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.progress-container span {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0 10px;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 5px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+}
+
+.progress {
+    height: 100%;
+    background: #ff7e5f;
+    border-radius: 5px;
+    width: 0%;
+}
+
+.volume-controls {
+    display: flex;
+    align-items: center;
+    width: 25%;
+    justify-content: flex-end;
+}
+
+.volume-controls input {
+    width: 100px;
+    margin-left: 10px;
+    -webkit-appearance: none;
+    height: 5px;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.2);
+    outline: none;
+}
+
+.volume-controls input::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: #ff7e5f;
+    cursor: pointer;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .main-content {
+        flex-direction: column;
+    }
+    
+    .player {
+        flex-direction: column;
+        position: relative;
+    }
+    
+    .current-song, .player-controls, .volume-controls {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    
+    .progress-container {
+        margin-top: 20px;
+    }
+}
